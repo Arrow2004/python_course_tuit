@@ -1,0 +1,31 @@
+{% load static %}
+<html>
+  <head>
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="" />
+    <title>{{lesson.theme}}</title>
+    
+    <link rel="stylesheet" href="{%static 'lesson.css'%}">
+    <link href="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.9.0/build/styles/monokai-sublime.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.9.0/build/highlight.min.js"></script>
+    <script>hljs.highlightAll();</script>
+  </head>
+  <body>
+    <aside>
+        <ul>
+        {%for x in lessons%}
+            <li><a href="{% url 'one_lesson' x.id%}">{{x.theme}}</a></li>
+        {%endfor%}
+        </ul>
+    </aside>
+    <main>
+        <h2>{{lesson.theme}}</h2>
+        <iframe src={{lesson.video}} width="560" height="315"  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen allowfullscreen width="100%" height="auto"  frameborder="0"></iframe>
+        <div class="content">
+            {{lesson.content|safe}}
+        </div>
+        <div class="problems">
+            {{lesson.problems|safe}}
+        </div>
+    </main>
+  </body>
+</html>

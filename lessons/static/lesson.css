@@ -1,0 +1,85 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-variation-settings:
+        "wdth" 100;
+}
+
+body {
+    display: flex;
+}
+
+aside {
+    width: 25%;
+    padding: 20px;
+}
+
+aside li {
+    list-style: none;
+    width: 90%;
+    color: #0D141C;
+    cursor: pointer;
+    font-size: 14pt;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+aside li:hover {
+    background: #E8EDF2;
+    transition: .3s all;
+}
+aside a{
+    text-decoration: none;
+    color: #0D141C;
+}
+main {
+    padding: 20px;
+    width: 75%;
+}
+
+div.content {
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-variation-settings:
+        "wdth" 100;
+    line-height: 2;
+}
+
+div.content p {
+    font-size: 14pt !important;
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-variation-settings:
+        "wdth" 100;
+}
+
+div.content ul,
+ol {
+    padding-left: 10px;
+    margin-left: 0;
+    list-style-position: inside;
+}
+
+div.problems {
+    color: #0D141C;
+    font-size: 14pt !important;
+}
+
+div.problems p {
+    font-size: 14pt !important;
+}
+code{
+    font-size: 12pt !important;
+    font-family: 'Courier New', Courier, monospace !important;
+    line-height: 1;
+    width: max-content;
+    padding: unset 80px !important;
+}
